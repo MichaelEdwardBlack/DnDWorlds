@@ -39,9 +39,13 @@ graph TD
 ## The East
 The eastern side of Thalidor has long maintained its traditional values. The people work hard, little villages aplenty to provide and supply goods for trade. Farm land is highly valued, and homemaking skills are passed from generation to generation. Sewing, cooking, cobbling, blacksmithing, healing, etc. are encouraged in both men and women.
 
-While food and trade thrives in this side of the kingdom, in recent years, a plague has slowly terrorized the land. Both magical healers and trained physicians have found little to treat the [bloodless death](../Conditions.md#bloodless-death). Traditions of the past have done little to combat modern challenges. 
+While food and trade thrives in this side of the kingdom, in recent years, a plague has slowly terrorized the land. Both magical healers and trained physicians have found little to treat the [bloodless death](../Conditions.md#the-bloodless-death). Traditions of the past have done little to combat modern challenges.
 
 ## The West
 The people of western Thalidor believe the East to be stuck in the past. A few large cities now dominate the land, people flocking to these capitals of innovation. The newest magical technology is all the rage, testing the boundaries of the past. The people clamor for more efficient ways to improve their lives, from flameless light that never burns out, to teleportation devices that can transport a person ten miles in any direction. Take caution, however, as one is just as likely to purchase a dupe or an untested device as they are the real thing.
 
 This technological craze has taken such priority with the people, without proper structure or planning, that food and basic supplies have become scarce, driving prices high and leaving many begging on the streets.
+
+## Karissa and the first arena
+
+Karissa, first of her name, Breaker of Traditions, Master of the Mountains, considered her older brother unfit to rule. She established the succession arena so she could take the throne. [We met her before she did it](../README.md#before-the-first-arena). The cult’s book had her brother’s name crossed out, but we still don’t know which side they’re on.

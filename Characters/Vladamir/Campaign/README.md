@@ -6,7 +6,11 @@ Will not hightlight every instance of party members...instead I'll just list the
 Party:
 * [Vlad](../Build.md)
 * [Roark](./Characters/Roark.md)
-* [Tibble](./Characters//Tibble.md)
+* [Tibble](./Characters/Tibble.md)
+
+**Last time:** [Older Percy walked away](#percys-choice). Roark caught Vlad manipulating the situation, and Tibble feels betrayed. The party may split up.
+
+[The West](#the-west-and-the-arena) · [Karissa and the cult](#before-the-first-arena) · [The bridges](#the-bridges) · [Loose ends](#loose-ends)
 
 ## Session 1 – Arrival in Hawthorne
 * Party meets at [Fair Lady Tavern](./Geography/Hawthorne.md#fair-lady-tavern) ([Chester](./Characters/Chester.md) the talking cat introduced).
@@ -221,3 +225,73 @@ Initiative begins.
 * Then: hands clap in the silence.
 * [Minerva](./Characters/Minerva.md) appears, her voice echoing through the hall:
 * “Well done. Mind if I join you?”
+
+## The West and the arena
+
+* [Minerva](./Characters/Minerva.md) asked to join us. Vlad wanted to see how far she would go, so he asked her to bring him a finger. She took one from the still unconscious Joseph. Vlad left it there.
+* We found a glowing road with incredibly fast vehicles, drones overhead and tubes to take payment. One tabaxi clipped off some claws to pay for a ride. We walked.
+* Tibble noticed Vlad’s thunder gauntlets had quit working and took us to a frog-like artificer she knew. His house was the size of a town. He offered to fix our gear and take Vlad on as an apprentice if Vlad could invent something.
+* Vlad rolled a 21 on an [assassin’s bow](./Items.md#assassins-bow). It only worked some of the time, but he got the apprenticeship and learned how [technomagic](./Items.md#technomagic) works. Ordinary magic was unreliable in the West unless Minerva was with us. Turns out she’s Athena, the very goddess Roark worships.
+
+### Champions of all four heirs
+
+* We agreed to champion Mallory, Teresa, Silvia and Szeth. Going into the competition, we still hadn’t told them we were representing everyone.
+* After the [Watchers](./Characters/Watchers.md) attacked several western cities, mechanical birds directed survivors to the White Manor for aid. The manor never sent them. We suspected a trap.
+* The people trusted Roark. Vlad wanted him to be the public voice for change while Vlad quietly pulled the strings.
+* In the arena we fought **ourselves** and lost. The Watchers are versions of us from other timelines. They’ve been killing Roark’s family across timelines to collect clockwork pieces like his [eye](./Items.md#clockwork-eye).
+* They stabbed young [Percy](./Characters/Percy.md) with a necrotic blade. Athena sent us back in time with the wound still open.
+
+## Before the first arena
+
+* We landed before [Karissa](./Government/README.md#karissa-and-the-first-arena) established the succession contest. She demanded we stop casting spells. In her time magic can cause wild, often dangerous side effects.
+* Karissa’s healer couldn’t heal Percy. Roark’s brother referred us to an even better healer, the founder of the town we traveled to. It was [an older Percy](./Characters/Percy.md#older-percy) from another timeline.
+* He hated us. According to him, every version of us becomes the Watchers. He healed our Percy anyway and told us he was working with Karissa to get people home and defeat the Watchers.
+* A young Athena appeared to Roark in a vision and asked him to find her. We headed south toward the river, investigating cult camps along the way.
+
+### The cult and Vlad’s brief engagement
+
+* Tibble scouted as a fly and a hawk. We fought a sphinx and her cultists, doing more damage to ourselves with wild magic than they did. After we pacified her, our best lead was a torn note reading “ensure that Karissa is…”
+* Vlad accidentally summoned archdevils in a tabaxi town, then joined the search for whoever did it. Winning a bet would have exposed him, so he lost on purpose and handed over the **sole of his shoe**. The crowd loved it.
+* Vlad kissed the girl beside him in celebration and somehow got engaged to Macy Monroe. Roark was determined to see this wedding through for his own amusement. Macy’s parent was another cult leader, so we visited the family estate.
+* Older Percy convinced Vlad a ridiculous white cape was customary wedding attire. Macy’s family promptly asked what he was wearing. We got caught in a string of lies and thrown out, but Roark’s wyrmling Fang stole a book with Karissa’s older brother’s name crossed out.
+* Vlad broke off the engagement. He and Macy barely knew each other and wanted different things. Tibble challenged older Percy on how he could be so sure who we’d become when he knew so little about us.
+
+## The bridges
+
+* Roark’s vision went black except for a light to the south. A girl’s voice called again. Vlad made a [shard](./Items.md#shared-sight) so Roark could see through his eyes.
+* We found Athena waiting with grey eyes. She explained that a **catalyst** supplies power, a **channel** lets us use it and a **bridge** points it where we want to go. We hoped to get home. The bridges would also connect us to our Watcher selves.
+* Athena led us to a cave. Roark trusted her and drank the water. When Vlad and Tibble balked, he cast Command and forced them to drink.
+
+### Roark and Garth
+
+* We helped little Roark forge a dagger. His father was proud. His brother Garth struggled at the forge. At home we heard Roark’s mother and sister talk about a poem about Athena.
+* A memory barrier separated us when ice wolves attacked. Little Minerva watched, seemingly certain Roark would be fine. Then we saw Garth leaving home. “But we were gonna grow up to become dragons together.” Garth told Roark to grow up. Dragons weren’t real.
+* We woke in a cave. Roark flickered between himself and his Watcher, Athena between whole and broken. Roark repeated the promise in two voices and turned into an adult bronze dragon.
+* Tibble got him coming back to himself every other round instead of every third. We spared him and saw the ice maze again. Our Roark sacrificed his anger at the bowl. **Watcher Roark sacrificed his empathy** and beheaded Vlad’s father in that timeline.
+
+### Undercover at the camp
+
+* Tree blights kept Vlad grappled for practically the whole fight. When a cult patrol approached, everyone except Roark and Percy hid. Roark talked his way into basic training, shoveled manure and befriended another dragonborn.
+* Roark used the [brooch](./Items.md#shapeshifting-brooch) to impersonate the captain. Vlad watched through Roark’s eyes and Tibble circled as a hawk. The captain’s lover took off Roark’s shirt, the brooch came with it and the alarm went up.
+* Tibble went down. Wild magic turned us into animals and made everyone immune to physical damage. That saved our lives, but the cultists could still grapple us. Percy and Roark’s new friend broke us out.
+* The dragonborn asked us to retrieve a sword. The next cave on the way was Vlad’s bridge. The details of what happened inside still need filling in.
+
+### Tibble’s memories
+
+* We saw Watcher Tibble searching timeline after timeline for a way to save her brother. Every attempt failed. By the time we saw her, she was desperate and broken.
+
+### Percy’s choice
+
+* In older Percy’s memories we saw our Watcher selves torture him, train him to kill and teach him to shut off his feelings. Then he got close to Ruby, the niece of his next target.
+* Percy told Ruby what he’d done. She told him it wasn’t his fault and he could still change. Terrified of what the Watchers would do to her if he disobeyed, he killed them both.
+* He brought their heads back a week late. The Watchers had assumed he’d run off. To them he was a pet. Percy had thought he was family.
+* Memories of his victims attacked. Roark’s new oath covered every Watcher, including older Percy. He offered to end Percy’s suffering if Percy agreed.
+* Vlad wanted to protect Percy and help him heal. He also knew that if healing failed, he could still use Percy against the Watchers.
+* **Vlad won the decision. Older Percy left to live his own life.** He owed us nothing. Roark caught Vlad manipulating events and doubts there’s any difference between him and the Watchers. Tibble feels betrayed too.
+
+### Loose ends
+
+* Can Vlad let his friends make a choice he disagrees with? A party split looks likely. We haven’t gone our separate ways yet in these notes.
+* Who sent the mechanical birds? Does the cult want Karissa crowned or killed?
+* Where are the other clockwork pieces, and how do we get back to our timeline?
+* Record Vlad’s bridge, his magic item reward and [two new wizard spells](../Build.md#level-10-decisions) once confirmed.

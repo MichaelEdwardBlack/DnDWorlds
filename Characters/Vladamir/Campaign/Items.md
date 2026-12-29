@@ -21,3 +21,19 @@ Allows the wearer to rewind time by 6 seconds once per long rest
 
 ## Sending Stone
 Allows the user to communicate accross great distances to the holder of its matching sending stone
+
+## Technomagic
+
+Vlad’s teacher in the West explained that magic is innate in living things. An artificer extracts that essence and builds it into a device. Tabaxi claws might lend speed, an elephant tusk strength and stability. A powerful effect might require a heart that’s still beating.
+
+### Assassin’s bow
+
+Vlad’s apprenticeship test. On release, the arrow teleports behind the target and strikes from the back. A 21 got the prototype working, albeit inconsistently.
+
+### Shared sight
+
+Vlad used a mind flayer tentacle to make a shard that sits behind Roark’s eye. Roark could see through Vlad’s eyes on the journey south. Vlad used the link in reverse to watch the [camp infiltration](./README.md#undercover-at-the-camp).
+
+### Shapeshifting brooch
+
+Lets the wearer take another form. Roark’s disguise as the cult captain dropped as soon as the brooch came off with his shirt.

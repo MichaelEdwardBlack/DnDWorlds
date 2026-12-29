@@ -3,7 +3,7 @@
 ## Character Info
 - **Name:** Vladamir  
 - **Race:** Githyanki  
-- **Class & Level:** Artificer (Armorer) 4 / Wizard (Abjuration) 1  
+- **Class & Level:** Artificer (Armorer) 4 / Wizard (Abjuration) 6
 - **Background:** Guild Artisan (Blacksmith)  
 - **Faction:** Zhentarim (Full Member)  
 - **Alignment:** Lawful Evil  
@@ -53,7 +53,8 @@
 - Defensive Field (bonus action = temp hitpoint for each artificer level = 4)
 
 **Wizard (Abjuration)**  
-- Arcane Ward (protective shield)  
+- Arcane Ward (protective shield)
+- Projected Ward (reaction to protect an ally)
 - Spellbook (expands prep options)  
 
 **Feat:** Magic Initiate (Warlock) – Armor of Agathys  
@@ -71,7 +72,11 @@
 
 **Spell Slots:**  
 - Level 1: 4  
-- Level 2: 2  
+- Level 2: 3
+- Level 3: 3
+- Level 4: 2
+
+Wizard 6 can add spells through 3rd level. Use the 4th-level slots to upcast. The spell list below is a partial record.
 
 **Cantrips:**  
 - Mage Hand (Racial)  
@@ -101,6 +106,17 @@
 **2nd Level Spells**
 - Misty Step (Racial)
 
+**3rd Level Spells**
+- Counterspell (Wizard)
+
+### Level 10 decisions
+
+- [ ] Pick two wizard spells. **Intellect Fortress** is the front-runner against Roark’s Hold Person and Command. **Blink** is another option. Tibble already has Slow.
+- [ ] Check whether Alarm is in the spellbook and confirm how the table handles ritual casts for recharging Arcane Ward.
+- [ ] Choose the magic item offered after Vlad’s bridge.
+
+**If Roark and I fight again:** AC 21, immune to fire, saves from +3 to +9. Staying at range still leaves me vulnerable to his spells. I only have +1 on Wisdom and Charisma saves. Keep a reaction available for Counterspell.
+
 ---
 
 ## Equipment
@@ -115,7 +131,7 @@
 - Bedroll
 - 2 [fish scales](./Campaign/Items.md#fish-scales)
 - 1 contaminated fish
-- Bundle of [yellow dream flowers](./Campaign//Items.md#yellow-dream-flowers)]
+- Bundle of [yellow dream flowers](./Campaign/Items.md#yellow-dream-flowers)
 - Mess Kit
 - Tinderbox
 - Waterskin
@@ -132,8 +148,8 @@
 ---
 
 ## Allies & Connections
-- **Roark (Dragonborn Paladin):** Powerful ally, outspoken, potential rival for influence.  
-- **Tibble (Halfling Druid):** Compassionate, guilt over brother’s plague injury.  
+- **Roark (Dragonborn Paladin):** Caught Vlad manipulating [Percy’s fate](./Campaign/README.md#percys-choice). Doubts Vlad is any different from the Watchers.
+- **Tibble (Halfling Druid):** Feels betrayed by Vlad. Her Watcher self keeps trying to save her brother.
 - **Mallory (Eastern Princess/Barbarian):** Values strength, gullible, loyal if flattered.  
 - **Teresa (Eastern Princess/Magical):** Rival to Mallory, potential long-term ally.  
 - **Craig (Healer of Eastwatch):** Researching plague cure, trusts Vlad somewhat.  
@@ -159,3 +175,9 @@ Ask yourself:
 - **Political Play:** Manipulate Mallory for short-term favor, pivot to Teresa for long-term plan.  
 - **Manipulative Edge:** Uses honesty/vulnerability to trick allies into loyalty.  
 - **Grand Goal:** Control East → infiltrate West → overthrow monarchy → new order under Vlad.  
+
+### What would make Vlad different?
+
+Vlad wanted Roark to speak for the people while he pulled the strings. He’s also been studying hive minds. If everyone could understand everyone else’s perspective, how much conflict could he prevent? How much individuality would he sacrifice to get there?
+
+[Older Percy](./Campaign/Characters/Percy.md#older-percy) was a test of that idea on a smaller scale. Vlad let a potentially powerful ally walk away. Can he give Roark and Tibble that same freedom if they decide to leave?

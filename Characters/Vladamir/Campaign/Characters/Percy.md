@@ -1,7 +1,7 @@
 # Percy
 
 **Race:** Shifter? (Beasthide, wolf-blooded)
-**Class:** Rough
+**Class:** Rogue
 
 ## Appearance & Traits
 * Small, wiry frame with **wolf-like ears**, slightly sharper teeth (fangs), and hairier than most boys his age
@@ -30,3 +30,11 @@
     - **To Tibble:** a reminder of innocence in the face of corruption
     - **To Vlad:** a potential tool to mold; a loyal pawn, apprentice, or even heir to his philosophy
 * His unique shifter bloodline could hold secrets about the [lycanthropy](../Conditions.md#lycanthropy) curse, making him central to unraveling the mystery.
+
+## Older Percy
+
+A healer and town founder from another timeline. He saved our young Percy from the Watchers’ necrotic blade. He’s working with Karissa against them, but believes every version of us eventually becomes one of them.
+
+The Watchers raised him as a weapon. Ruby believed he could change even after he confessed what he’d done. He killed her and her uncle under orders. When he returned, the people he thought of as family called him a pet.
+
+**Last seen:** [Leaving to live his own life](../README.md#percys-choice). Vlad won the decision over Roark and let him go free.

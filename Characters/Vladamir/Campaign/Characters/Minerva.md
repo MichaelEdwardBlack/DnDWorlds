@@ -1,6 +1,6 @@
 # Minerva
 
-Type: Ethereal Being / Spirit Guide (exact nature unknown)
+**Identity:** Athena, the goddess Roark worships. She gave him the [Clockwork Eye](../Items.md#clockwork-eye), saved us in the arena and explained [the bridges](../README.md#the-bridges). Ordinary magic worked in the West when she was with us.
 
 First Encounter: On road to Eastwatch, after Hawthorne's destruction
 
@@ -36,7 +36,7 @@ First Encounter: On road to Eastwatch, after Hawthorne's destruction
 * Keeps appearing to the party specifically → suggests they are part of her design.
 * By guiding them into trials (like the maze), she may be testing their worthiness for a larger role.
 
-## ❓ Theories (Vlad's POV)
+## ❓ Early theories before the reveal
 
 * Celestial/Planar Agent: A servant of a higher power, watching for imbalance across the continent.
 * Manifestation of Balance: Perhaps not a "person" but a force, tethered to the East but cut off from the West.
